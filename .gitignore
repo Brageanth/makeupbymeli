@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Thumbnails
+._*
+
+# Files that might appear in the root of a volume
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+
+# IDE files
+.idea
+.vscode
+.vercel
